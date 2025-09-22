@@ -1,0 +1,5 @@
+const urlMappings = {
+    'oficios': 'https://seusite.com/oficios',
+    'cadastro': 'https://seusite.com/cadastro',
+    // ... e assim por diante
+};
